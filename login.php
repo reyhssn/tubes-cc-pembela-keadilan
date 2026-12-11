@@ -28,13 +28,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 catat_akses('login');
 page_header('Login');
 ?>
-<h2>Login</h2>
-<?php if ($error !== ''): ?><p class="err"><?= h($error) ?></p><?php endif; ?>
-<form method="post" action="login.php">
-    <label>Username</label>
-    <input type="text" name="username" required autofocus>
-    <label>Password</label>
-    <input type="password" name="password" required>
-    <button type="submit">Masuk</button>
-</form>
+<h2>Masuk</h2>
+<p class="subtitle">Masukkan username dan password untuk membuka Menu Utama.</p>
+<div class="panel">
+    <?php if ($error !== ''): ?>
+    <p class="alert-error" role="alert"><?= h($error) ?></p>
+    <?php endif; ?>
+    <form method="post" action="login.php">
+        <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" autocomplete="username" required autofocus>
+        </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" autocomplete="current-password" required>
+        </div>
+        <?php $cls = server_class(server_hostname()); ?>
+        <button class="submit-button <?= h($cls) ?>" type="submit">Masuk</button>
+    </form>
+</div>
 <?php page_footer();

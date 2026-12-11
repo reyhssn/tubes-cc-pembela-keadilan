@@ -38,10 +38,10 @@ CREATE TABLE IF NOT EXISTS log_akses (
 
 -- GANTI dengan data asli 4 anggota kelompok
 INSERT INTO anggota (nama, nim, peran) VALUES
-    ('Nama Anggota 1', '1020000001', 'Network dan Load Balancer'),
-    ('Nama Anggota 2', '1020000002', 'Web Server'),
-    ('Nama Anggota 3', '1020000003', 'Database Server'),
-    ('Nama Anggota 4', '1020000004', 'Aplikasi dan Dokumentasi');
+    ('Tubagus Muchammad Dzaky Nashrullah Sutalaksana ', '102022400167', 'Network dan Load Balancer'),
+    ('Rizaldy Ramadhan', '102022430064', 'Web Server'),
+    ('Nouvail Bravislampa', '102022400303', 'Database Server'),
+    ('Reyhan Omar Al Hassan', '102022400206', 'Aplikasi dan Dokumentasi');
 
 -- Password semua akun demo: Tubes2026 (hash bcrypt)
 INSERT INTO users (username, password_hash, anggota_id) VALUES
